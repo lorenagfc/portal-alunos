@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "The Mix";
+  src: url("./assets/fonts/TheMixPlain.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "The Mix";
+  src: url("./assets/fonts/TheMixItalic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "The Mix";
+  src: url("./assets/fonts/TheMixBold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "The Mix";
+  src: url("./assets/fonts/TheMixBoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+}
+
+body {
+  font-family: "The Mix", Verdana, "Times New Roman", Times, serif;
+}
